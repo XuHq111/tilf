@@ -1,0 +1,1 @@
+"""cli-anything-tilf — CLI harness for the Tilf pixel art editor."""
